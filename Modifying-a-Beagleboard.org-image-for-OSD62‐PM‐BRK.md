@@ -113,6 +113,12 @@ The SD card is now prepared with a default Beagle image. You will need to modify
 The SD card is now ready. You can insert the SD card into OSD62-PM-BRK's SD card slot.
 
 ## Powering your OSD62-PM-BRK board
+### Via USB
+1. Using a USB cable to connect the USB-C Upstream Facing Port(UFP) and host computer's USB port will initialize a USB RNDIS interface
+2. In your browser you can use this address: https://192.168.7.2:3000/?folder=/home/debian to open the VSCode server hosted by OSD62-PM-BRK
+3. Clicking on Terminal>New Terminal will bring up the command line interface
+
+### Using UART console
 1. Connect USB to UART adapter to Host machine USB port
 2. Connect UART side of the USB to UART adapter to UART header(JP1) of OSD62-PM-BRK
 3. Connect accessories: Camera/Display. Note that the display comes with it's own power supply. Display needs to be powered separately from the board
