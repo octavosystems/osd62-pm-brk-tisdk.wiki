@@ -1,4 +1,4 @@
-This page will walk you through the steps you need to follow to generate a Beagleboard.org image for OSD62-PM-BRK
+This page will walk you through the steps you need to follow to generate a Beagleboard.org® image for OSD62-PM-BRK
 
 
 
