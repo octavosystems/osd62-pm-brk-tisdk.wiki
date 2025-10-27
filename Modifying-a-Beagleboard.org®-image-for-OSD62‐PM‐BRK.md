@@ -48,9 +48,9 @@ The SD card is now prepared with a default Beagle image. You will need to modify
    ```
 9. Run the setup script from osd62-pm-brk-tisdk(BRK_PATH) location
    ```
-   ./osd625_brk_sdk_setup <PATH TO SDK>
+   ./osd625_brk_sdk_setup.sh <PATH TO SDK>
    ```
-10. Cahnge directory to SDK_PATH
+10. Change directory to SDK_PATH
    ```
    cd <PATH TO SDK>
    ```
